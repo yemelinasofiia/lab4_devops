@@ -1,0 +1,17 @@
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node / tooling (на випадок, якщо додасте)
+node_modules/
+dist/
+build/
+*.log
+
+# Звітні матеріали (якщо експортуватимете у PDF/DOCX)
+*.pdf
+*.docx
